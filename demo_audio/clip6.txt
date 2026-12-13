@@ -1,0 +1,2 @@
+**1:45 – Step 5: empty question**
+With curl -i you can see the status line: an empty question returns HTTP 422 with an error message. A missing field, a non-string question, or more than 1000 characters gets the same treatment. If the model providers fail, the API returns 500 rather than pretending the policies don't cover the question.

@@ -1,0 +1,30 @@
+INFO:     Started server process [228]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:53201 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53206 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53206 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53208 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53211 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53211 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:httpx:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:llm:Answered by LLM:openai/gpt-oss-120b
+INFO:     127.0.0.1:53213 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53217 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53217 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53223 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53223 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:httpx:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:llm:Answered by LLM:openai/gpt-oss-120b
+INFO:     127.0.0.1:53219 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53233 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53233 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:httpx:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:llm:Answered by LLM:openai/gpt-oss-120b
+INFO:     127.0.0.1:53235 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53239 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53239 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53241 - "POST /ask HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:53244 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53244 - "GET /v1/models HTTP/1.1" 404 Not Found

@@ -1,0 +1,2 @@
+**1:25 – Step 4: "Can I bring my dog to the office?"**
+Nothing in the policies covers pets. The response is answered: false, the fixed refusal message and an empty citations list. The service also refuses if the model claims an answer but none of its quotes can be verified, even after one retry.

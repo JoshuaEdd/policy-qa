@@ -1,0 +1,2 @@
+**0:00 – Introduction and server start**
+This is a question-answering API over Kestrel Nova's ten policy documents. When the server starts, it loads the policies and splits them into 48 chunks, one per numbered section. It indexes each chunk two ways: with BM25 for exact terms, and with local B G E small embeddings for meaning. Answers come from openai/gpt-oss-120b on Groq, with two Gemini models as fallbacks.

@@ -1,0 +1,2 @@
+**0:20 – Step 1: health check**
+First, GET slash health returns status OK, so the server is up and the index is built.

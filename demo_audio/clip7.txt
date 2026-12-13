@@ -1,0 +1,2 @@
+**2:00 – Tests and results**
+The test suite has 10 tests and uses a fake model. It covers quote repair, invented quotes becoming refusals, refusals with empty citations, the five invalid inputs, and model failure returning 500. In results.csv, the final run scored 12 out of 12 answerable questions correct and 3 out of 3 refusals correct. Two answers were first mis-graded by the keyword grader because the model wrote a Unicode narrow space in "31 March" and "24 hours". I corrected those two outcomes by hand and gave the reason in the notes column.

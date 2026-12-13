@@ -1,0 +1,17 @@
+{
+  "1":  {"type": "answer", "must_include": ["20"], "docs": ["01_annual_leave_policy"]},
+  "2":  {"type": "answer", "must_include": [["5", "five"], "31 March"], "docs": ["01_annual_leave_policy"]},
+  "3":  {"type": "answer", "must_include": [["more than 2", "more than two", "3 or more", "three or more"]], "docs": ["02_sick_leave_policy"]},
+  "4":  {"type": "answer", "must_include": ["Tuesday", "Thursday"], "docs": ["03_remote_and_hybrid_work_policy"]},
+  "5":  {"type": "answer", "must_include": ["21"], "docs": ["04_business_travel_policy"]},
+  "6":  {"type": "answer", "must_include": ["30"], "docs": ["05_expense_reimbursement_policy"]},
+  "7":  {"type": "answer", "must_include": ["24 hours", "IT"], "docs": ["06_it_equipment_and_security_policy"]},
+  "8":  {"type": "answer", "must_include": ["400000"], "docs": ["07_learning_and_development_policy"]},
+  "9":  {"type": "answer", "must_include": [["10 working days", "ten working days"]], "docs": ["08_parental_leave_policy"]},
+  "10": {"type": "answer", "must_include": ["15000", "Compliance", ["5 working days", "five working days"]], "docs": ["09_code_of_conduct_gifts_policy"]},
+  "11": {"type": "answer", "must_include": ["80000", "Finance"], "docs": ["04_business_travel_policy", "05_expense_reimbursement_policy"]},
+  "12": {"type": "answer", "must_include": ["150000", ["paid out", "pay out", "paid to you", "be paid"]], "docs": ["07_learning_and_development_policy", "01_annual_leave_policy"]},
+  "13": {"type": "refuse"},
+  "14": {"type": "refuse"},
+  "15": {"type": "refuse"}
+}

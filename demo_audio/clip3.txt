@@ -1,0 +1,2 @@
+**0:30 – Step 2: "How much paternity leave do I get?"**
+A simple question. The answer is 10 working days at full pay. Look at the citation: the doc_id, section 2, and a quote that includes the markdown bold from the source file. I don't trust the model's quote as written. I look it up in the policy file, then return the exact source text and the section the text actually sits in. A quote I can't find is dropped.
